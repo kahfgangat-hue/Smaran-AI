@@ -1,0 +1,1108 @@
+.caregiver-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+
+
+.caregiver-header {
+  min-height: 82px;
+  padding: 14px 35px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+.caregiver-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.caregiver-brand-icon {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 14px;
+
+  background: #e8f7ee;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 27px;
+}
+
+.caregiver-brand h1 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.caregiver-brand p {
+  margin: 3px 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.caregiver-user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.caregiver-user-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  font-size: 17px;
+  font-weight: 650;
+}
+
+.caregiver-user-icon {
+  font-size: 24px;
+}
+
+.caregiver-logout {
+  min-height: 44px;
+  padding: 9px 18px;
+
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #334155;
+
+  font-size: 15px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.caregiver-logout:hover {
+  background: #f1f5f9;
+}
+
+
+
+.caregiver-container {
+  width: 100%;
+  max-width: 1150px;
+
+  margin: 0 auto;
+
+  padding: 35px 25px 60px;
+
+  box-sizing: border-box;
+}
+
+
+.caregiver-welcome {
+  min-height: 145px;
+
+  padding: 28px 32px;
+
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    #edf8f1,
+    #f8fbff
+  );
+
+  border: 1px solid #dcefe2;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+.caregiver-welcome-label {
+  display: inline-block;
+
+  margin-bottom: 8px;
+
+  color: #2f855a;
+
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.caregiver-welcome h2 {
+  margin: 0;
+
+  font-size: 30px;
+  line-height: 1.25;
+}
+
+.caregiver-welcome p {
+  margin: 8px 0 0;
+
+  color: #64748b;
+
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.caregiver-welcome-icon {
+  width: 76px;
+  height: 76px;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 37px;
+
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+
+.caregiver-tabs {
+  margin: 25px 0;
+
+  padding: 7px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 6px;
+
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.caregiver-tabs button {
+  min-height: 58px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: transparent;
+
+  color: #64748b;
+
+  font-size: 17px;
+  font-weight: 650;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  position: relative;
+
+  transition: 0.2s ease;
+}
+
+.caregiver-tabs button:hover {
+  background: #f5f8fb;
+  color: #334155;
+}
+
+.caregiver-tabs button.active {
+  background: #eaf6ee;
+  color: #276749;
+}
+
+.alert-count {
+  min-width: 23px;
+  height: 23px;
+
+  padding: 0 6px;
+
+  box-sizing: border-box;
+
+  border-radius: 20px;
+
+  background: #dc2626;
+  color: #ffffff;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+  font-weight: 750;
+}
+
+
+
+.caregiver-section {
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 28px;
+}
+
+.section-label {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #2f855a;
+
+  font-size: 12px;
+  font-weight: 750;
+
+  letter-spacing: 0.8px;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  font-size: 28px;
+}
+
+.section-heading p {
+  margin: 7px 0 0;
+
+  color: #64748b;
+
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.elder-count {
+  min-width: 85px;
+
+  padding: 13px 15px;
+
+  border-radius: 14px;
+
+  background: #f1f7f3;
+
+  text-align: center;
+}
+
+.elder-count strong {
+  display: block;
+
+  font-size: 25px;
+  color: #276749;
+}
+
+.elder-count span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+
+
+.elder-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(270px, 1fr));
+
+  gap: 20px;
+}
+
+.elder-card {
+  padding: 22px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 4px 14px rgba(0, 0, 0, 0.04);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.elder-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #c8dfd0;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.elder-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.elder-photo {
+  width: 76px;
+  height: 76px;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  background: #edf2f7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 35px;
+
+  border: 3px solid #edf5ef;
+}
+
+.elder-photo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.elder-alert-badge {
+  padding: 7px 10px;
+
+  border-radius: 20px;
+
+  background: #fff1f2;
+
+  color: #b91c1c;
+
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.elder-card-content {
+  padding: 18px 0 17px;
+}
+
+.elder-card h3 {
+  margin: 0;
+
+  font-size: 22px;
+}
+
+.elder-age {
+  margin: 6px 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+}
+
+.elder-about {
+  margin: 10px 0 0;
+
+  color: #475569;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+}
+
+.elder-progress-button {
+  width: 100%;
+
+  min-height: 52px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #2f855a;
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  transition: 0.2s ease;
+}
+
+.elder-progress-button:hover {
+  background: #276749;
+}
+
+.button-arrow {
+  margin-left: auto;
+  margin-right: 10px;
+
+  font-size: 20px;
+}
+
+/* =========================================
+   SELECT ELDER
+========================================= */
+
+.select-elder {
+  max-width: 550px;
+
+  margin: 25px auto;
+
+  padding: 40px 25px;
+
+  text-align: center;
+
+  border: 2px dashed #dbe5df;
+
+  border-radius: 18px;
+
+  background: #f9fcfa;
+}
+
+.select-elder-icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.select-elder h3 {
+  margin: 0;
+
+  font-size: 24px;
+}
+
+.select-elder p {
+  color: #64748b;
+
+  font-size: 16px;
+  line-height: 1.6;
+
+  margin: 10px auto 22px;
+}
+
+.select-elder button {
+  min-height: 50px;
+
+  padding: 12px 22px;
+
+  border: none;
+  border-radius: 11px;
+
+  background: #2f855a;
+  color: #ffffff;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+
+.selected-elder {
+  padding: 20px;
+
+  border-radius: 16px;
+
+  background: #f7faf8;
+
+  border: 1px solid #dfece3;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-bottom: 20px;
+}
+
+.selected-elder-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.selected-elder-avatar {
+  width: 65px;
+  height: 65px;
+
+  border-radius: 50%;
+
+  background: #e8f2eb;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 30px;
+
+  flex-shrink: 0;
+}
+
+.selected-elder-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.selected-label {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #2f855a;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.selected-elder h3 {
+  margin: 0;
+
+  font-size: 23px;
+}
+
+.selected-elder p {
+  margin: 3px 0 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.change-elder-button {
+  min-height: 45px;
+
+  padding: 9px 16px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #334155;
+
+  font-size: 14px;
+  font-weight: 650;
+
+  cursor: pointer;
+}
+
+
+
+.caregiver-stats {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 18px;
+
+  margin-bottom: 28px;
+}
+
+.caregiver-stat-card {
+  padding: 22px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 13px;
+
+  background: #eef6f1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 25px;
+}
+
+.caregiver-stat-card strong {
+  display: block;
+
+  font-size: 27px;
+
+  color: #1f2937;
+}
+
+.caregiver-stat-card span {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+
+
+.caregiver-history {
+  border-top: 1px solid #e2e8f0;
+
+  padding-top: 24px;
+}
+
+.history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 15px;
+}
+
+.history-heading h3 {
+  margin: 0;
+
+  font-size: 20px;
+}
+
+.history-heading span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.caregiver-history-item {
+  min-height: 76px;
+
+  padding: 13px 15px;
+
+  margin-bottom: 10px;
+
+  border: 1px solid #e5eaf0;
+  border-radius: 13px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+}
+
+.history-game-icon {
+  width: 45px;
+  height: 45px;
+
+  border-radius: 11px;
+
+  background: #f0f4fa;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+
+  flex-shrink: 0;
+}
+
+.history-game-info {
+  flex: 1;
+}
+
+.history-game-info strong {
+  display: block;
+
+  font-size: 16px;
+}
+
+.history-game-info p {
+  margin: 4px 0 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.history-accuracy {
+  text-align: right;
+}
+
+.history-accuracy strong {
+  display: block;
+
+  color: #276749;
+
+  font-size: 20px;
+}
+
+.history-accuracy span {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #64748b;
+
+  font-size: 12px;
+}
+
+
+
+.empty-caregiver,
+.no-alerts {
+  padding: 50px 25px;
+
+  text-align: center;
+
+  border: 2px dashed #dbe3eb;
+
+  border-radius: 17px;
+
+  background: #fafcfd;
+}
+
+.empty-icon,
+.no-alerts-icon {
+  font-size: 48px;
+
+  margin-bottom: 10px;
+}
+
+.empty-caregiver h3,
+.no-alerts h3 {
+  margin: 0;
+
+  font-size: 22px;
+}
+
+.empty-caregiver p,
+.no-alerts p {
+  max-width: 480px;
+
+  margin: 9px auto 0;
+
+  color: #64748b;
+
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.alert-item {
+  padding: 20px;
+
+  border: 1px solid #fecaca;
+  border-left: 5px solid #dc2626;
+
+  border-radius: 14px;
+
+  background: #fffafa;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.alert-icon {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 12px;
+
+  background: #fee2e2;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+
+  flex-shrink: 0;
+}
+
+.alert-content {
+  flex: 1;
+}
+
+.alert-content strong {
+  display: block;
+
+  font-size: 19px;
+}
+
+.alert-content p {
+  margin: 5px 0 13px;
+
+  color: #64748b;
+
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.alert-content button {
+  min-height: 43px;
+
+  padding: 9px 15px;
+
+  border: 1px solid #fca5a5;
+  border-radius: 9px;
+
+  background: #ffffff;
+  color: #b91c1c;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+
+.caregiver-loading {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.caregiver-loading-icon {
+  width: 75px;
+  height: 75px;
+
+  border-radius: 50%;
+
+  background: #eaf6ee;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 38px;
+
+  margin-bottom: 15px;
+}
+
+.caregiver-loading h2 {
+  margin: 0;
+
+  font-size: 24px;
+}
+
+.caregiver-loading p {
+  color: #64748b;
+
+  font-size: 16px;
+}
+
+
+
+button:focus-visible {
+  outline: 4px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+
+
+@media (max-width: 700px) {
+
+  .caregiver-header {
+    padding: 14px 18px;
+
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .caregiver-brand-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 23px;
+  }
+
+  .caregiver-brand h1 {
+    font-size: 21px;
+  }
+
+  .caregiver-brand p {
+    font-size: 12px;
+  }
+
+  .caregiver-user {
+    gap: 8px;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .caregiver-user-info {
+    font-size: 14px;
+  }
+
+  .caregiver-logout {
+    min-height: 40px;
+    padding: 7px 13px;
+  }
+
+  .caregiver-container {
+    padding: 20px 12px 40px;
+  }
+
+  .caregiver-welcome {
+    padding: 22px;
+
+    min-height: auto;
+  }
+
+  .caregiver-welcome h2 {
+    font-size: 24px;
+  }
+
+  .caregiver-welcome p {
+    font-size: 15px;
+  }
+
+  .caregiver-welcome-icon {
+    display: none;
+  }
+
+  .caregiver-tabs {
+    grid-template-columns: 1fr;
+
+    gap: 5px;
+  }
+
+  .caregiver-tabs button {
+    min-height: 54px;
+  }
+
+  .caregiver-section {
+    padding: 20px 15px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .section-heading h2 {
+    font-size: 24px;
+  }
+
+  .elder-count {
+    min-width: 65px;
+  }
+
+  .elder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-elder {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .change-elder-button {
+    width: 100%;
+  }
+
+  .caregiver-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .caregiver-history-item {
+    align-items: flex-start;
+  }
+
+  .history-accuracy {
+    min-width: 55px;
+  }
+
+  .alert-item {
+    padding: 15px;
+  }
+}
+
+
+@media (max-width: 430px) {
+
+  .caregiver-header {
+    flex-direction: column;
+  }
+
+  .caregiver-user {
+    width: 100%;
+
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .caregiver-brand {
+    width: 100%;
+  }
+
+  .caregiver-tabs button {
+    font-size: 16px;
+  }
+
+  .elder-card {
+    padding: 18px;
+  }
+
+  .caregiver-stat-card {
+    padding: 17px;
+  }
+
+  .caregiver-stat-card strong {
+    font-size: 24px;
+  }
+}

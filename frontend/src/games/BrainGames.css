@@ -1,0 +1,351 @@
+/* =========================================================
+   BRAIN GAMES
+   Senior-friendly UI
+========================================================= */
+
+.brain-games-page {
+  min-height: 100vh;
+  padding: 32px 20px 50px;
+  background: #f4f7fb;
+  color: #243044;
+}
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.brain-games-container {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.brain-back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  padding: 12px 20px;
+
+  margin-bottom: 28px;
+
+  border: 2px solid #d7deea;
+  border-radius: 12px;
+
+  background: #ffffff;
+  color: #26364d;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.brain-back-button:hover {
+  background: #eef3f9;
+  border-color: #b9c6d8;
+  transform: translateY(-1px);
+}
+
+.brain-back-button:focus-visible {
+  outline: 4px solid rgba(65, 105, 170, 0.35);
+  outline-offset: 3px;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.brain-games-container h1 {
+  margin: 0;
+
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 700;
+
+  text-align: center;
+  color: #1f2d3d;
+}
+
+.brain-subtitle {
+  max-width: 700px;
+
+  margin: 14px auto 40px;
+
+  color: #526174;
+
+  font-size: 20px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+/* =========================================================
+   GAMES GRID
+========================================================= */
+
+.brain-games-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+/* =========================================================
+   GAME CARD
+========================================================= */
+
+.brain-game-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  min-height: 330px;
+
+  padding: 32px 28px;
+
+  border: 2px solid #e0e6ef;
+  border-radius: 20px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 6px 20px rgba(35, 55, 80, 0.08);
+
+  text-align: center;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.brain-game-card:hover {
+  transform: translateY(-4px);
+
+  border-color: #b8c7dc;
+
+  box-shadow:
+    0 10px 28px rgba(35, 55, 80, 0.13);
+}
+
+/* =========================================================
+   CARD ICON
+========================================================= */
+
+.brain-game-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 82px;
+  height: 82px;
+
+  margin-bottom: 20px;
+
+  border-radius: 20px;
+
+  background: #eef3ff;
+
+  font-size: 48px;
+
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.brain-game-card h2 {
+  margin: 0 0 12px;
+
+  color: #25344a;
+
+  font-size: 25px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+/* =========================================================
+   CARD DESCRIPTION
+========================================================= */
+
+.brain-game-card p {
+  max-width: 480px;
+
+  margin: 0;
+
+  color: #596779;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  min-height: 58px;
+}
+
+/* =========================================================
+   PLAY BUTTON
+========================================================= */
+
+.brain-play-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 150px;
+  min-height: 50px;
+
+  margin-top: auto;
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #4d68b8;
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.brain-play-button:hover {
+  background: #3f579f;
+  transform: translateY(-2px);
+}
+
+.brain-play-button:active {
+  transform: translateY(0);
+}
+
+.brain-play-button:focus-visible {
+  outline: 4px solid rgba(65, 105, 170, 0.35);
+  outline-offset: 3px;
+}
+
+/* =========================================================
+   GENERAL BUTTON SAFETY
+========================================================= */
+
+.brain-games-page button {
+  font-family: inherit;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+  .brain-games-page {
+    padding: 24px 14px 40px;
+  }
+
+  .brain-games-container h1 {
+    font-size: 32px;
+  }
+
+  .brain-subtitle {
+    margin-bottom: 30px;
+
+    font-size: 18px;
+    line-height: 1.55;
+  }
+
+  .brain-games-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .brain-game-card {
+    min-height: 300px;
+    padding: 28px 22px;
+  }
+
+  .brain-game-card h2 {
+    font-size: 23px;
+  }
+
+  .brain-game-card p {
+    font-size: 17px;
+  }
+
+  .brain-game-icon {
+    width: 76px;
+    height: 76px;
+
+    font-size: 44px;
+  }
+
+  .brain-play-button {
+    width: 100%;
+    min-height: 52px;
+  }
+}
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .brain-games-page {
+    padding: 20px 12px 35px;
+  }
+
+  .brain-games-container h1 {
+    font-size: 29px;
+  }
+
+  .brain-subtitle {
+    font-size: 17px;
+  }
+
+  .brain-game-card {
+    padding: 25px 18px;
+  }
+
+  .brain-game-card h2 {
+    font-size: 22px;
+  }
+
+  .brain-game-card p {
+    font-size: 16px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .brain-back-button,
+  .brain-game-card,
+  .brain-play-button {
+    transition: none;
+  }
+
+  .brain-back-button:hover,
+  .brain-game-card:hover,
+  .brain-play-button:hover {
+    transform: none;
+  }
+}

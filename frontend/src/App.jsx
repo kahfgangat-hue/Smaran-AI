@@ -1,122 +1,244 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+} from "react-router-dom";
+
+// =========================
+// Authentication
+// =========================
+
+import RoleSelection from "./pages/auth/RoleSelection";
+import ElderLogin from "./pages/auth/ElderLogin";
+import ElderRegister from "./pages/auth/ElderRegister";
+import CaregiverLogin from "./pages/auth/CaregiverLogin";
+import CaregiverRegister from "./pages/auth/CaregiverRegister";
+
+// =========================
+// Dashboards
+// =========================
+
+import ElderDashboard from "./pages/elderly/ElderDashboard";
+import CaregiverDashboard from "./pages/caregiver/CaregiverDashboard";
+
+// =========================
+// Profile
+// =========================
+
+import ElderProfile from "./pages/profile/ElderProfile";
+
+// =========================
+// Progress
+// =========================
+
+import Progress from "./pages/progress/Progress";
+
+// =========================
+// Memory Games
+// =========================
+
+import MemoryGame from "./pages/games/MemoryGame";
+import ObjectRecallGame from "./pages/games/ObjectRecallGame";
+import SequenceMemoryGame from "./pages/games/SequenceMemoryGame";
+
+// =========================
+// Brain Games
+// =========================
+
+import BrainGames from "./pages/games/BrainGames";
+import PatternMatchGame from "./pages/games/PatternMatchGame";
+import OddOneOutGame from "./pages/games/OddOneOutGame";
+
+// =========================
+// Learning Games
+// =========================
+
+import LearningGames from "./pages/games/LearningGames";
+import NumberGame from "./pages/games/NumberGame";
+import WordGame from "./pages/games/WordGame";
+
+// =========================
+// Reasoning Games
+// =========================
+
+import ReasoningGames from "./pages/games/ReasoningGames";
+
+// =========================
+// Chess Puzzle
+// =========================
+
+import ChessPuzzleGame from "./pages/games/ChessPuzzleGame";
+
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <BrowserRouter>
 
-      <div className="ticks"></div>
+      <Routes>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        {/* =========================
+            HOME
+        ========================= */}
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <Route
+          path="/"
+          element={<RoleSelection />}
+        />
+
+
+        {/* =========================
+            ELDER AUTH
+        ========================= */}
+
+        <Route
+          path="/elder/login"
+          element={<ElderLogin />}
+        />
+
+        <Route
+          path="/elder/register"
+          element={<ElderRegister />}
+        />
+
+
+        {/* =========================
+            ELDER DASHBOARD
+        ========================= */}
+
+        <Route
+          path="/elder/dashboard"
+          element={<ElderDashboard />}
+        />
+
+
+        {/* =========================
+            ELDER PROFILE
+        ========================= */}
+
+        <Route
+          path="/elder/profile"
+          element={<ElderProfile />}
+        />
+
+
+        {/* =========================
+            ELDER PROGRESS
+        ========================= */}
+
+        <Route
+          path="/elder/progress"
+          element={<Progress />}
+        />
+
+
+        {/* =========================
+            MEMORY GAMES
+        ========================= */}
+
+        <Route
+          path="/elder/memory-game"
+          element={<MemoryGame />}
+        />
+
+        <Route
+          path="/elder/games/object-recall"
+          element={<ObjectRecallGame />}
+        />
+
+        {/* IMPORTANT:
+            This route matches the URL used
+            by the Sequence Memory button.
+        */}
+
+        <Route
+          path="/elder/games/sequence-recall"
+          element={<SequenceMemoryGame />}
+        />
+
+
+        {/* =========================
+            BRAIN GAMES
+        ========================= */}
+
+        <Route
+          path="/elder/brain-games"
+          element={<BrainGames />}
+        />
+
+        <Route
+          path="/elder/brain-games/pattern-match"
+          element={<PatternMatchGame />}
+        />
+
+        <Route
+          path="/elder/brain-games/odd-one-out"
+          element={<OddOneOutGame />}
+        />
+
+
+        {/* =========================
+            LEARNING GAMES
+        ========================= */}
+
+        <Route
+          path="/elder/learning-games"
+          element={<LearningGames />}
+        />
+
+        <Route
+          path="/elder/learning-games/number-game"
+          element={<NumberGame />}
+        />
+
+        <Route
+          path="/elder/learning-games/word-game"
+          element={<WordGame />}
+        />
+
+
+        {/* =========================
+            REASONING GAMES
+        ========================= */}
+
+        <Route
+          path="/elder/reasoning-games"
+          element={<ReasoningGames />}
+        />
+
+        <Route
+          path="/elder/reasoning-games/chess-puzzle"
+          element={<ChessPuzzleGame />}
+        />
+
+
+        {/* =========================
+            CAREGIVER AUTH
+        ========================= */}
+
+        <Route
+          path="/caregiver/login"
+          element={<CaregiverLogin />}
+        />
+
+        <Route
+          path="/caregiver/register"
+          element={<CaregiverRegister />}
+        />
+
+
+        {/* =========================
+            CAREGIVER DASHBOARD
+        ========================= */}
+
+        <Route
+          path="/caregiver/dashboard"
+          element={<CaregiverDashboard />}
+        />
+
+      </Routes>
+
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;

@@ -1,0 +1,160 @@
+.memory-game {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background: #f5f7fb;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 800px;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.round-label {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.instruction {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.object-grid,
+.answer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.memory-object,
+.answer-object {
+  min-height: 130px;
+  border: 2px solid #d9deea;
+  border-radius: 16px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.answer-object {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.answer-object:hover {
+  transform: translateY(-3px);
+  border-color: #6c63ff;
+}
+
+.answer-object.selected {
+  border-color: #6c63ff;
+  background: #eeeaff;
+}
+
+.memory-object span,
+.answer-object span {
+  font-size: 45px;
+}
+
+.submit-button,
+.back-button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 24px;
+  margin: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.submit-button {
+  background: #6c63ff;
+  color: white;
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back-button {
+  background: #e9ecf3;
+  color: #333;
+}
+
+.selected-sequence {
+  min-height: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  padding: 15px;
+  border: 2px dashed #d9deea;
+  border-radius: 15px;
+  background: #fafbff;
+}
+
+.selected-sequence span {
+  font-size: 38px;
+}
+
+.result-container {
+  max-width: 700px;
+}
+
+.result-icon {
+  font-size: 55px;
+}
+
+.final-score {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.ai-analysis {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #f3f1ff;
+  text-align: left;
+}
+
+.ai-analysis h2 {
+  text-align: center;
+}
+
+.ai-analysis-text p {
+  margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+  .game-container {
+    padding: 20px;
+  }
+
+  .object-grid,
+  .answer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .memory-object,
+  .answer-object {
+    min-height: 110px;
+  }
+}

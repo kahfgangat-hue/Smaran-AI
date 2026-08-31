@@ -1,0 +1,172 @@
+.word-game {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5f7fb;
+}
+
+.word-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.word-back {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #e8ecf4;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.word-back:hover {
+  background: #dce2ed;
+}
+
+.word-round {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.word-container h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.word-instruction {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.word-difficulty {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.word-display {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 30px auto;
+}
+
+.word-box {
+  min-width: 110px;
+  min-height: 65px;
+
+  padding: 10px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: white;
+  border-radius: 15px;
+
+  font-size: 22px;
+  font-weight: bold;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.word-container h2 {
+  margin: 25px 0 20px;
+}
+
+.word-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 750px;
+  margin: 0 auto 25px;
+}
+
+.word-option {
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.word-option:hover {
+  background: #f0f3f8;
+}
+
+.word-option.selected {
+  border-color: #4b6cb7;
+  background: #eaf0ff;
+}
+
+.word-message {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px;
+}
+
+.word-submit {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 12px;
+  background: #4b6cb7;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.word-submit:hover {
+  opacity: 0.9;
+}
+
+.word-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result-container {
+  padding-top: 30px;
+}
+
+.word-result-icon {
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+.word-final-score {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.word-ai {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.word-ai h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  .word-options {
+    grid-template-columns: 1fr;
+  }
+
+  .word-container h1 {
+    font-size: 30px;
+  }
+
+  .word-box {
+    min-width: 90px;
+    font-size: 18px;
+  }
+}

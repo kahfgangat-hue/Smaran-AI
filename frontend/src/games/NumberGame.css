@@ -1,0 +1,170 @@
+.number-game {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f5f7fb;
+}
+
+.number-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.number-back {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #e8ecf4;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.number-back:hover {
+  background: #dce2ed;
+}
+
+.number-round {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.number-container h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.number-instruction {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.number-difficulty {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.number-display {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 30px auto;
+}
+
+.number-box {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: white;
+  border-radius: 15px;
+
+  font-size: 32px;
+  font-weight: bold;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.number-container h2 {
+  margin: 25px 0 20px;
+}
+
+.number-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.number-option {
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.number-option:hover {
+  background: #f0f3f8;
+}
+
+.number-option.selected {
+  border-color: #4b6cb7;
+  background: #eaf0ff;
+}
+
+.number-message {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px;
+}
+
+.number-submit {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 12px;
+  background: #4b6cb7;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.number-submit:hover {
+  opacity: 0.9;
+}
+
+.number-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result-container {
+  padding-top: 30px;
+}
+
+.number-result-icon {
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+.number-final-score {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.number-ai {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.number-ai h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  .number-options {
+    grid-template-columns: 1fr;
+  }
+
+  .number-container h1 {
+    font-size: 30px;
+  }
+
+  .number-box {
+    width: 60px;
+    height: 60px;
+    font-size: 26px;
+  }
+}
