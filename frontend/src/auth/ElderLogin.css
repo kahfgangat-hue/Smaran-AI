@@ -1,0 +1,386 @@
+
+
+.elder-login-page {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f4f7fb 0%,
+      #eef3f9 100%
+    );
+}
+
+
+
+
+.elder-login-card {
+  width: 100%;
+  max-width: 500px;
+
+  padding: 44px 40px;
+
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 12px 35px rgba(
+      31,
+      48,
+      72,
+      0.12
+    );
+}
+
+
+
+
+.elder-login-brand {
+  text-align: center;
+
+  margin-bottom: 32px;
+}
+
+
+.elder-login-brand h1 {
+  margin: 0;
+
+  color: #294b78;
+
+  font-size: 40px;
+
+  font-weight: 800;
+
+  letter-spacing: -0.5px;
+}
+
+
+.elder-login-brand p {
+  margin: 9px 0 0;
+
+  color: #64748b;
+
+  font-size: 17px;
+
+  line-height: 1.5;
+}
+
+
+
+.elder-login-title {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+
+.elder-login-title h2 {
+  margin: 0 0 10px;
+
+  color: #1f2937;
+
+  font-size: 30px;
+
+  line-height: 1.25;
+}
+
+
+.elder-login-title p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 18px;
+
+  line-height: 1.5;
+}
+
+
+
+.elder-login-form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+
+
+
+.elder-login-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+
+
+
+.elder-login-group label {
+  color: #27364a;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  line-height: 1.4;
+}
+
+
+
+
+.elder-login-group input {
+  width: 100%;
+
+  min-height: 58px;
+
+  padding: 0 18px;
+
+  box-sizing: border-box;
+
+  border: 2px solid #d5dce7;
+
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  color: #1f2937;
+
+  font-size: 18px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.elder-login-group input::placeholder {
+  color: #8a96a6;
+
+  opacity: 1;
+}
+
+
+.elder-login-group input:focus {
+  border-color: #4b6cb7;
+
+  box-shadow:
+    0 0 0 4px rgba(
+      75,
+      108,
+      183,
+      0.14
+    );
+}
+
+
+
+
+.elder-login-message {
+  padding: 15px 16px;
+
+  border-radius: 12px;
+
+  background: #fff1f1;
+
+  border: 1px solid #f1b8b8;
+
+  color: #9b2525;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  line-height: 1.5;
+}
+
+
+
+.elder-login-button {
+  width: 100%;
+
+  min-height: 60px;
+
+  padding: 14px 20px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #4b6cb7;
+
+  color: #ffffff;
+
+  font-size: 19px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.elder-login-button:hover {
+  background: #3e5da2;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 7px 16px rgba(
+      62,
+      93,
+      162,
+      0.2
+    );
+}
+
+
+.elder-login-button:active {
+  transform: translateY(0);
+}
+
+
+.elder-login-button:focus-visible {
+  outline: 4px solid rgba(
+    75,
+    108,
+    183,
+    0.25
+  );
+
+  outline-offset: 3px;
+}
+
+
+
+
+.elder-login-register {
+  margin-top: 30px;
+
+  padding-top: 25px;
+
+  border-top: 1px solid #e5e9ef;
+
+  text-align: center;
+}
+
+
+.elder-login-register p {
+  margin: 0 0 9px;
+
+  color: #64748b;
+
+  font-size: 17px;
+}
+
+
+.elder-create-link {
+  display: inline-block;
+
+  color: #3f5fa8;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+.elder-create-link:hover {
+  text-decoration: underline;
+}
+
+
+.elder-create-link:focus-visible {
+  outline: 3px solid rgba(
+    75,
+    108,
+    183,
+    0.25
+  );
+
+  outline-offset: 4px;
+
+  border-radius: 4px;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+  .elder-login-page {
+    padding: 24px 14px;
+
+    align-items: flex-start;
+  }
+
+
+  .elder-login-card {
+    margin-top: 20px;
+
+    padding: 34px 22px;
+
+    border-radius: 20px;
+  }
+
+
+  .elder-login-brand h1 {
+    font-size: 34px;
+  }
+
+
+  .elder-login-brand p {
+    font-size: 16px;
+  }
+
+
+  .elder-login-title h2 {
+    font-size: 27px;
+  }
+
+
+  .elder-login-title p {
+    font-size: 17px;
+  }
+
+
+  .elder-login-group label {
+    font-size: 17px;
+  }
+
+
+  .elder-login-group input {
+    min-height: 58px;
+
+    font-size: 17px;
+  }
+
+
+  .elder-login-button {
+    min-height: 60px;
+
+    font-size: 18px;
+  }
+}
